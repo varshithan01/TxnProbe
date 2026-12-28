@@ -3,7 +3,7 @@
 A small transaction API and a tool that attacks it to find money bugs:
 double debit on retries, double spend, daily limit bypass and ledger mismatch.
 
-![](txn_01.png)
+![](txn_01.pjg)
 
 ## Run
     pip install -r requirements.txt
