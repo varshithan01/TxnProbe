@@ -3,7 +3,9 @@
 A small transaction API and a tool that attacks it to find money bugs:
 double debit on retries, double spend, daily limit bypass and ledger mismatch.
 
-![](txn_01.jpg)
+<p align="center">
+  <img src="txn_01.jpg" alt="Money transfer" width="600">
+</p>
 
 ## Run
     pip install -r requirements.txt
